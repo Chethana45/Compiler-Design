@@ -14,7 +14,7 @@ Compiler-Design/
 ├── Hash_table.c
 ├── Lexical_analyzer.c
 ├── Symbol_table.c
-│
+│__lexer.l
 └── README.md
 ```
 
